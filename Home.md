@@ -5,7 +5,7 @@ Wiki pages linked from here can not only be used to discuss the Viper editor, bu
 
 ## Abstract
 
-The Viper editor was written by me, Ed Howland (ed.whowland@gmail.com), to help to overcome some 
+The Viper editor was written by me, Ed Howland (ed.howland@gmail.com), to help to overcome some 
 shortcommings of traditional programmer's editors when used with screen readers. I wanted an editor that told me only what I 
 needed to know at the time I needed to know it. For instance, updating the status bar or chrome of a graphical window, while cool for someone who can choose to glance at it,
 it just gets in the way for anyone using a screen reader. I also wanted some of the features found in more elaborate IDE's or editors designedfor programmers.

@@ -54,3 +54,39 @@ Basically, these settings just announce punctuation, special characters and whit
 your own preference or the voice, etc. Also, this settings file sets typing echo to characters. You might want only words, or characters and words.
 
 ^.
+## Viper Setup
+
+Viper should run out of the box. But there are some configuration settings you may want to apply.
+
+### viperrc
+
+Viper looks for a file .viperrc in first '~' or the current directly. Any command you can use in the editor itself
+can be usedin these files. Typically, you would these files to load snippet collections and set file association rules.
+You can also load any SimpleCov report with the 'load_cov'. This must be a coverage.json file.
+
+Note: All snippet collections and other configuration files are in JSON format. But '.viperrc' files are in Viper command syntax.
+
+^.
+
+^.
+### Viper command Syntax
+
+When invoke the command entry buffer with Alt+;, you can enter Viper commands. If you are familiar with Vim, this is similar to the ':' command. You can get a list of these commands.
+The commands take the form: 'command [arg1 [arg2 ...]]. Some commands take an argumentand some take no arguments or take 2 arguments.
+#### Comments
+
+You can use Shell or Ruby style comments. Just place a '#' before anything you want to comment. Any line starting with a comment 
+will not be interpreted. Any comment after a command will be ignored. This is useful for commenting why you performed some  action. Here is an example:
+
+```
+# this line is ignored
+load_cov coverage/coverage.json # Loading SimpleCov report
+```
+
+
+
+This comment style also applies to .viperrc files
+
+^.
+
+^.

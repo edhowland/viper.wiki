@@ -48,12 +48,12 @@ Viper is run from any Unix shell where Ruby 2 is installed. This includes the Te
 I include a link to the VoiceOver Activity profile I use for this application.
 
 
-^.
+
 [VoiceOver Terminal Activity.voprefs](VoiceOver Terminal Activity.voprefs)
 Basically, these settings just announce punctuation, special characters and whitespace. You might also want to adjust the speech rate to
 your own preference or the voice, etc. Also, this settings file sets typing echo to characters. You might want only words, or characters and words.
 
-^.
+
 ## Viper Setup
 
 Viper should run out of the box. But there are some configuration settings you may want to apply.
@@ -66,9 +66,9 @@ You can also load any SimpleCov report with the 'load_cov'. This must be a cover
 
 Note: All snippet collections and other configuration files are in JSON format. But '.viperrc' files are in Viper command syntax.
 
-^.
 
-^.
+
+
 ### Viper command Syntax
 
 When invoke the command entry buffer with Alt+;, you can enter Viper commands. If you are familiar with Vim, this is similar to the ':' command. You can get a list of these commands.
@@ -87,6 +87,5 @@ load_cov coverage/coverage.json # Loading SimpleCov report
 
 This comment style also applies to .viperrc files
 
-^.
 
-^.
+

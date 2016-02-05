@@ -60,7 +60,7 @@ Viper should run out of the box. But there are some configuration settings you m
 
 ### viperrc
 
-Viper looks for a file .viperrc in first '~' or the current directly. Any command you can use in the editor itself
+Viper looks for a file .viperrc in first '~' or the current directory. Any command you can use in the editor itself
 can be usedin these files. Typically, you would these files to load snippet collections and set file association rules.
 You can also load any SimpleCov report with the 'load_cov'. This must be a coverage.json file.
 

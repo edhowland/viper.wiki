@@ -2,7 +2,7 @@
 
 ## Goals of the Viper Project
 
-Viper was designed to overcome some shortcomingsof using screenreaders with traditional programmer's editors and IDEs.
+Viper was designed to overcome some shortcomings of using screenreaders with traditional programmer's editors and IDEs.
 With this in mind, it is hoped that Viper and its subprojects and this wiki can become a clearinghouse
 for tools, settings and tips of use to any blind or visually impaired software engineer.
 

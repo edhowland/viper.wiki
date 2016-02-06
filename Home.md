@@ -12,7 +12,7 @@ it just gets in the way for anyone using a screen reader. I also wanted some of 
 
 ## Wiki Editing Policy
 
-Any are welcome to edit this page and all pages from here with the proviso that the content remain on subject and adhere to [Code of Conduct](CODE-OF-CONDUCT).
+Any are welcome to edit this page and all pages from here with the proviso that the content remain on subject and adhere to[Code of Conduct](CODE_OF_CONDUCT).
 The subject matter is only the Viper editor or tools used by blind and visually impairedprogrammers. This can also include tools for general use by visual impaired users
 that would also be of interest to the blind programmer community. For instance, discussion about web browsers, screen reader software, Braille readers, etc.
 

@@ -15,6 +15,7 @@ You should have the following environment:
 - POSIX-based OS, either Linux or BSD such as Mac OS/X.
 - Ruby 2.x  installed.
 - Bundler gem installed.
+
 ### Git
 
 You should have git installed from your package manager, but this is not actually required to install and use Viper.
@@ -27,7 +28,7 @@ this document with more installation environments like Microsoft Windows, for ex
 
 ### Installation from GitHub
 
-Follow this following instructions:
+Follow these  instructions:
 
 ```
   $ git clone git@github.com:edhowland/viper.git
@@ -70,7 +71,7 @@ Viper - Editor in Ruby for visually impaired programmers
 
 ## Editing your first file
 
-Now travel to your source code you directory you want to beging editing with Viper.
+Now travel to your source code directory you want to begin editing with Viper.
 Use the 'viper' executable and give it a file:
 
 ```
@@ -85,4 +86,3 @@ To exit the editor: Press Ctrl-Q.
 
 ###### Continue to the next page in the sidebar.
 
-^.

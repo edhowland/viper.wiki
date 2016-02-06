@@ -9,9 +9,7 @@ Viper ships with the following tool support:
 
 - Syntax Checking
 - Little Linter
-
 - Code Coverage
-```
 
 
 ### Syntax Check
@@ -39,11 +37,6 @@ ruby-haml-contrib - Elegant, structured XHTML/XML templating engine - addons
 ruby-merb-haml - Plugin library for Merb that provides access to ruby-haml
 ruby-text-format - Ruby library for text formatting
 
-
-^.
-
-^.
 Since you can use the pipe! command to stream any buffer through any program that accepts stdin and sends to stdout, you might have some luck
 with some of these tools. YMMV.
 
-^.

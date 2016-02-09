@@ -45,6 +45,12 @@ Command yank - Yanks the contents of the current into the clipboard.
 
 The Snippet commands are listed in full on this page: [Snipptes](Snippets)
 
+
+## File Association Commands 
+
+Commands for associating File Buffers are listed here: [File Associations](FileAssociations)
+
+
 ## Misc. Commands
 
 These commands are in not particular category or any special order.
@@ -56,7 +62,8 @@ Command report - Reports the name of the current buffer and several of its curre
 Command check - Performs a Ruby syntax check on the current buffer.  
 Command lint - Invokes the Little Linter on the contents of the current buffer. Opens a new Scratch Buffer with its repor if any errors, warnings are found.  
 Command pipe - Pipes the contents of the current buffer to a system program. The stdout of this program and stderr are reported.  
-Command pipe exclaim - (pipe!) The contents of the current buffer are piped to a system program and the stdout of that program are replaced in the current buffer. This can be useful to indent a source file.
+Command pipe exclaim - (pipe!) The contents of the current buffer are piped to a system program and the stdout of that program are replaced in the current buffer. This can be useful to indent a source file.  
+Command r! program - Invokes the program and inserts its stdout into the current buffer at the cursor.
 
 
 

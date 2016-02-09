@@ -18,6 +18,12 @@ Meta+d d - Hold down the Meta key (see below) and press 'd'. Then press 'd' agai
 Meta+d Shift+End - Hold down the Meta key  and the 'd' Then hold down the Shift key and press the End key.
 
 
+##Terminology
+
+Any terms not defined on this page can also be found in the [Glossary](Glossary)
+
+
+
 ## The Cursor
 
 In this guide the term 'cursor' is mentioned. Since Viper is an audible editor, not a visual editor, one can not see where the current cursor is currently on the screen.

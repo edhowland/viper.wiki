@@ -4,6 +4,8 @@
 - [Document Conventions](DocumentConventions)
 - [Installation and Startup](InstallationAndStartup)
 - [Operations](Operations)
+- [Commands](Commands)
 - [Snippets](Snippets)
 - [File Associations](FileAssociations)
 - [Source Code Tools](SourceCodeTools)
+- [Glossary](Glossary)

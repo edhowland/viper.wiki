@@ -53,7 +53,7 @@ The Tab key behaves differently if there is a recognized snippet label to the le
 If that snippet can be found, the contents of the snippet are insertedinstead of 2 spaces. 
 #### Tab Points
 
-If the character sequence  Caret Period exists anywhere to the right of the cursor, the cursor is advanced to that tab point. The Tab Point is first erased so text can be inserted at that point.
+If the character sequence  Caret Period exists anywhere to the right of the cursor, the cursor is advanced to that tab point when the Tab key is pressed. The Tab Point is first erased so text can be inserted at that point.
 
 
 Return - The Return key or Enter insrts a new line into the buffer at the current cursor position. The current line is now at column 0 on a new line line number.  
@@ -81,6 +81,7 @@ Meta+d Shift+End - Deletes to end of the current line.
 
 Meta+d Shift+Page Up - Deletes to top of the buffer. From the current cursor position.  
 Meta+d Shift+Page Down - Deletes to bottom of the current buffer from the current cursor position.  
+Control+a Backspace - Selects the entire buffer and deletes it. The contents are retained in the clipboard.  
 
 
 
@@ -94,7 +95,7 @@ Control+a - Selects the entire buffer.
 
 ### Cut, Copy and Paste
 
-Control+x - Cuts the selected text, deleting it from the buffer, and placing it into the clipboard.  
+Control+x - Cuts the selected text, deleting it from the buffer, and placing it into the clipboard. The mark is unset after this operation.  
 Control+c - Copies the selected text and places it in the clipboard. Leaves the buffer unchanged. Unsets the mark pointer.  
 Control+v - Inserts the contents of the clipboard into the buffer at the current cursor.
 
@@ -134,7 +135,7 @@ Function Key 2 - Reports the name, position, line and current association of the
 ## Buffer keys
 
 Control+t - Rotates the current to the back of the buffer ring, making the next buffer in the ring the current buffer.    
-Command n - Rotates the buffer ring forward. Performs the action as the Control+t operation.  
+Command n - Rotates the buffer ring forward. Performs the same action as the Control+t operation.  
 Command p - Rotates the buffer ring backward. Effectivelyreversing the Control+t operation.  
 Control+s - Saves the current buffer to disk, if a File Buffer.
 Control+a - Selects the eintire contents of the current buffer.  

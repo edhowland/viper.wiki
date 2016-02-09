@@ -22,4 +22,3 @@ assocx .md markdown
 load rubocop rubocop
 ```
 
-^.

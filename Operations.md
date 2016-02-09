@@ -6,19 +6,21 @@ This page describes basic operations of the Viper source code editor.
 
 ### Exiting the editor
 
-You can exit the editor at any time with Ctrl-Q. You can exit and save the current buffer, or exit without saving. There are many other ways to exit the editor:
+You can exit the editor at any time with Control+q. You can exit and save the current buffer, or exit without saving. There are many other ways to exit the editor:
 
-Ctrl-Q: Quit and be asked to save the current buffer if dirty.  
+Control+q: Quit and be asked to save the current buffer if dirty.  
 Command: q!  
 Command: wq - Write the current buffer and exit.  
 Escape ZZ - Write the current buffer and exit.  
-Ctrl-S, Ctrl-Q - Save the current buffer and exit.
+Control+s, Control+q - Save the current buffer and exit.
 
 ## Writing and saving the buffer
 
 
-Ctrl-S - Save the current buffer.  
+Control+s - Save the current buffer.  
 Command: w [filename] - Writes the current buffer, possibly to a new filename.  
+
+
 ## Cursor movement
 
 This section lists ways to move around the buffer or file:

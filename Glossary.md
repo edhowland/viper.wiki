@@ -17,6 +17,6 @@ This page lists some of the terms used elsewhere in this guide
 - Scratch Buffer - A Buffer that text can be inserted, deleted, copied and pasted, but is not associated with any file.
 - Snippet - A chunk of text that be inserted in the current bufferwhen the Tab key is pressed and a recognized Snippet Name exists to the immediate left of the Cursor.
 - Snippet Collection - A collection of Snippets that are associated with the current buffer.  Snippet Collections are named 'ruby', 'spec' and 'markdown'. If no collection is in effect, it is the 'default' collection.
-Snippet Name - The identifier of the current Snippet. E.g. 'def' refers to the Snippet 'def' in the 'ruby' collection.
+- Snippet Name - The identifier of the current Snippet. E.g. 'def' refers to the Snippet 'def' in the 'ruby' collection.
 - Tab Point - The character sequence Caret Period is a Tab Point. The cursor will be advancedto this point when a Snippet is expanded in the current buffer. Also, whenever the Tab key is pressed and further Tab Points exist ahead of the current cursor.
 

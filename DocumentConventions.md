@@ -58,22 +58,22 @@ Shift - The Shift key. Uusually located at the second to the last row of keys an
 Control 
 
 Control - The Control key. Usually labeled Ctrl and found at the bottom left and right of most keyboards. YMMV.  
-Control A - Holding down the Control key and the a key simutaneously. This refers to any other combination.  
-Control Z - The final control combination.  
+Control+a - Holding down the Control key and the a key simutaneously. This refers to any other combination.  
+Control+z - The final control combination.  
 
-## Alt key
+## Alt key (The Meta key)
 
 The Alt key is usually located near the Control key. On Mac keyboardsit is just to right of the Control key, but is called Option and might have a funny symbol. For the purposes of this
 guide, it wil be referred to as the Meta key.
 
 Meta - The Alt or Option key. Located near the control key and/or the Space key.  
-Meta D - Hold down the Meta key and the D key simultaneously. Used to invoke a longer key chord for longer buffer deletions.  
+Meta+D - Hold down the Meta key and the D key simultaneously. Used to invoke a longer key chord for longer buffer deletions.  
   Note: These keystrokes are referred to as a 'chord' elsewhere in this guide.  
-Meta semicolon - Hold down the Meta key and the semicolon key simultaneously. Used to invoke the command entry area of the Viper editor.
+Meta+semicolon - Hold down the Meta key and the semicolon key simultaneously. Used to invoke the command entry area of the Viper editor.
 
 ### Command
 
-The key chord: Meta semicolon, used to invoke the Command buffer will be shortened to the Command sequence for brevity, from here out. For example,
+The key chord: Meta+semicolon, used to invoke the Command buffer will be shortened to the Command sequence for brevity, from here out. For example,
 Command rew exclaim, will mean press the Command chord, then enter rew and exclamation key. (Uusually press Return to perform this action.)
 
 

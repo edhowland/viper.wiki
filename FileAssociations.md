@@ -56,6 +56,8 @@ assocd %r{*/docs/} markdown
 
 Note: You must use the '%r{regex}' style to use a regular expression with the 'assocd' command to disambiguate any forward slashes from the normal regular expression syntax.
 
+In the case of a directory match, it is more specific than any file part match or extension match. The order of prioritymatches are as follows:
 
-
-
+1. assocd - Directory match
+2. assocf - File part match
+3. assocx - Extension match.

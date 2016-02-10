@@ -81,8 +81,8 @@ end
 
 ```
 
-This snippet could be labeled 'ife' for if/else expansion. The first tab point is consummed after the snippet has been expanded.
-The second one is consummed after the user enters the first expression, and presses Tab.
+This snippet could be labeled 'ife' for if/else expansion. The first tab point is consumed after the snippet has been expanded.
+The second one is consumed after the user enters the first expression, and presses Tab.
 
 ## dump
 
@@ -187,4 +187,3 @@ apply ife ruby
 The above commandwill expand the 'ife' snippet from the 'ruby' collection in the current buffer
 at the cursor, despite that we are editing a file associated with the 'spec' collection.
 
-^.

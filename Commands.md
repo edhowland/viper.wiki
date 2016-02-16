@@ -13,8 +13,8 @@ Meta+semicolon
 
 # On this page
 
-- [Editor Commands](Editor-Commands)
-- [Buffer Commands](Buffer-Commands)
+- [Editor Commands](Editor_Commands)
+- [Buffer Commands](Buffer_Commands)
 
 
 

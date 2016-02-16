@@ -11,6 +11,13 @@ The Command entry area is invoked with the following key chord:
 
 Meta+semicolon
 
+# On this page
+
+- [Editor Commands](Editor-Commands)
+- [Buffer Commands](Buffer-Commands)
+
+
+
 ## Editor Commands
 
 Command q -  Exits the editor. You will be asked to save any unsaved changes to your buffer, if a File Buffer.  

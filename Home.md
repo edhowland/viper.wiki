@@ -5,7 +5,7 @@ Wiki pages linked from here can not only be used to discuss the Viper editor, bu
 
 ## Abstract
 
-The Viper editor was written by me, Ed Howland (ed.howland@gmail.com), to help to overcome some 
+The Viper editor was written by me, Ed Howland [https://github.com/edhowland](https://github.com/edhowland), to help to overcome some 
 shortcommings of traditional programmer's editors when used with screen readers. I wanted an editor that told me only what I 
 needed to know at the time I needed to know it. For instance, updating the status bar or chrome of a graphical window, while cool for someone who can choose to glance at it,
 it just gets in the way for anyone using a screen reader. I also wanted some of the features found in more elaborate IDE's or editors designedfor programmers.
@@ -26,12 +26,11 @@ You can clone the project with:
 ```
 
 
-It was developed inside a Ubuntu 14.04 Vagrantbox hosted on my Macbook Air. I am using OS X Yosemite 10.10.5.
 
 
 ### Ruby version and gems
 
-ruby 2.2.2p95 (2015-04-13 revision 50295) [x86_64-linux]
+Ruby version 2.4 or later.
 
 
 
@@ -39,8 +38,9 @@ ruby 2.2.2p95 (2015-04-13 revision 50295) [x86_64-linux]
 
 The gems are listed in the Gemfile in the root folder of the GitHub progect. But also listed here:
 
-- JSON - Used for configuration settings, and interfacing to Rubocop and SimpleCov
-- Pry - Built-in debugger for the Viper editor itself.
+- gem 'pry'
+- gem 'remedy', '0.2.0'
+- gem 'kpeg', '1.1.0'
 
 ## Mac VoiceOver  Settings
 
@@ -58,34 +58,28 @@ your own preference or the voice, etc. Also, this settings file sets typing echo
 
 Viper should run out of the box. But there are some configuration settings you may want to apply.
 
-### viperrc
+### '~/.viperrc'
 
-Viper looks for a file .viperrc in first '~' or the current directory. Any command you can use in the editor itself
-can be usedin these files. Typically, you would these files to load snippet collections and set file association rules.
-You can also load any SimpleCov report with the 'load_cov'. This must be a coverage.json file.
+Viper looks for a file '~/.viperrc' ($HOME/.viperc) for any Vish settings
+or functions or commands. Any commands you can use in the command mode
+can be usedin these files. Typically, you would these files to loadmacros and other functions or aliases.
 
-Note: All snippet collections and other configuration files are in JSON format. But '.viperrc' files are in Viper command syntax.
-
+See [[Vish]] and [[Macros]]
 
 
 
 ### Viper command Syntax
 
-When invoke the command entry buffer with Alt+;, you can enter Viper commands. If you are familiar with Vim, this is similar to the ':' command. You can get a list of these commands.
-The commands take the form: 'command [arg1 [arg2 ...]]. Some commands take an argumentand some take no arguments or take 2 arguments.
-#### Comments
-
-You can use Shell or Ruby style comments. Just place a '#' before anything you want to comment. Any line starting with a comment 
-will not be interpreted. Any comment after a command will be ignored. This is useful for commenting why you performed some  action. Here is an example:
-
-```
-# this line is ignored
-load_cov coverage/coverage.json # Loading SimpleCov report
-```
+When invoke the command entry buffer with Alt+; (Meta plus semicolon), you can enter Viper commands. If you are familiar with Vim, this is similar to the ':' (colon)  command.
+But there is actually more to command mode than simple Vim style commands. See [[CommandMode]]
+The Vim style commands are actually aliases to longer snippets of Vish code.
 
 
 
-This comment style also applies to .viperrc files
 
 
+
+## Want to learn more?
+
+Go to [[BootUp]]
 

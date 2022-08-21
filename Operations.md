@@ -21,6 +21,8 @@ Control+s - Save the current buffer.
 Command: w [filename] - Writes the current buffer, possibly to a new filename.  
 
 
+
+For a complete list see [[SpecialKeys]]
 ## Cursor movement
 
 This section lists ways to move around the buffer or file:

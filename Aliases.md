@@ -1,0 +1,1 @@
+alias wn="save; next; buffer_name"

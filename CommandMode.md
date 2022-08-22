@@ -372,7 +372,7 @@ _mode=viper bind ctrl_p { ins_date } { nop; echo date inserted }
 
 Now test it out.
 
-- Press control plus p 
+- Press control plus p
 
 You should hear:
 

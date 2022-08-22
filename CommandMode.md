@@ -325,7 +325,7 @@ We'll just cheat and use fn_3 (function key 3)
 First check if control plus p is bound:
 
 1. Press function key 3
-- Press control plus p
+2. Press control plus p
 
 > no help for key ctrl_p in mode viper
 
@@ -372,7 +372,7 @@ _mode=viper bind ctrl_p { ins_date } { nop; echo date inserted }
 
 Now test it out.
 
-- Press control plus p (ctrl_p)
+- Press control plus p 
 
 You should hear:
 

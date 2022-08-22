@@ -2,9 +2,9 @@
 
 Command mode is a mode of the Viper editor that can be invoked with meta + semicolon (Alt + ';').
 This is similar to invoking command mode in Vi or Vim with Shift + ":", (colon).
-Once in Command mode, a single line of Vish syntax can be entered and once Enter or Return
+Once in Command mode, a single line of Vish syntax can be entered and once Enter key
 is pressed, the line will be evaluated in Vish command language and immediately executed.
-
+After this has happened, you will be return to Viper editing mode.
 
 
 See [[Vish]] for more information on Vish syntax.
@@ -35,6 +35,11 @@ Note this can be aliased to a Vim-like command:
 
 ```
 alias wq="save ; exit"
+```
+
+Then to invoke it with:
+
+```
 wq
 ```
 
@@ -150,7 +155,7 @@ wn
 
 
 But we can do even better than the above. Note, that the editor gives us
-no audible feedback as to which editor is being edited.
+no audible feedback as to which buffer is being edited.
 
 ```
 alias wn="save; next; buffer_name"
@@ -189,7 +194,7 @@ is restricted to future Vish syntax where you reference the operating system env
 
 ### Special Viper variables
 
-Viper uses the convention of prefixing its internal variables with the '_' (underscore) character.
+Viper uses the convention of prefixing its internal variables with the '_'  character.
 
 Here are some useful Viper variables
 
@@ -273,7 +278,7 @@ You might be interested as to how rbang does its work.
 
 This function is defined in <viper home>/scripts/016_functions.vsh:
 
-````
+```
 function rbang(cmd) { sh :cmd | ins :_buf }
 ```
 

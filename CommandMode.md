@@ -8,6 +8,7 @@ is pressed, the line will be evaluated in Vish command language and immediately 
 
 
 See [[Vish]] for more information on Vish syntax.
+See [[Modes]] for a fuller list of available modes in Viper
 
 Note: They are many aliases already present in the standard Viper distribution
 and many of them act like those in Vim.
@@ -22,6 +23,7 @@ Each individual statement must be delimited by a ';' (semicolon), or other Vish
 delimiter. See [[Vish]] for a list of these.
 
 ### Example of a multi-statement command sequence.
+
 ```
 save ; exit
 ```
@@ -70,8 +72,11 @@ ls
 echo hello world >foo.txt
 touch foo.txt
 rm foo.txt
+pwd
 ```
 
+Note the above interacts with objects in the current directory of your computer's
+filesystem.  You can also interact with Viper's [[VirtualFileSystem]]
 
 ### Command substitution
 
@@ -109,7 +114,7 @@ syntax once you have brought into scope with the up arrow.
 
 Consider the following use case:
 
-You want to edit files file1.txt, file2.txt .... thrut file10.txt
+You want to edit files file1.txt, file2.txt .... thru file10.txt
 And you have not previously entered these on the command line when Viper was invoked.
 
 You can do the following sequence:
@@ -124,16 +129,10 @@ You can do the following sequence:
 - Use the del key and then insert '2'
 - Finally press Enter
 
-After this sequence you be editing file2.txt. Repeat the sequence and replace '2'
+After this sequence you will be editing file2.txt. Repeat the sequence and replace '2'
 with '3' and continue.
 
-
-
-
-
-
-
-### Combining these techniques into an useful alias: 'wn'
+### Combining these techniques into an useful alias like Vim's 'wn'
 
 
 ```
@@ -154,7 +153,7 @@ But we can do even better than the above. Note, that the editor gives us
 no audible feedback as to which editor is being edited.
 
 ```
-aliaswn="save; next; buffer_name"
+alias wn="save; next; buffer_name"
 ```
 
 ## Vish variables
@@ -197,12 +196,13 @@ Here are some useful Viper variables
 - _buf   : The current buffer
 - _mode    : The current mode See [[Modes]]
 - vroot : The pathname of the  of the root of the mounted virtual file system. See [[VirtualFileSystem]]
-- - vhome  : The location of the Viper distribution in the local star nix file system.ind
-
+ - vhome  : The location of the Viper distribution in the local star nix file system
 
 ### Setting variables to a value temporarily
 
 Vish allows you to set a variable that only has an effect during the current invocation of a command.
+This works much like Bash. The variable is restored to its previous state
+like it was never set or modified.
 
 ##### Let's see this in action
 
@@ -227,8 +227,8 @@ alias
 Or see the page: [[Aliases]]
 
 
-Note: aliases can also reference each other. Once we have discussed functions in the next section,
-we will see how to combine and cross reference aliases and functions with each other.
+Note: aliases can also reference other aliases or functions.
+We will see how to combine and cross reference aliases and functions with each other in the upcoming section on functions.
 
 
 ## Functions
@@ -247,15 +247,19 @@ Then to run it:
 date "%Y-%m-%d"
 ```
 
+See the page [[VishFunctions]] to explore the syntax of defining functions
+in Vish and invoking them.
+
 
 ### Combining both functions and aliases.
 
 For a further example, say we want to run the above type of function and insert its output
 into the current buffer. There is already an existing function: 'rbang' that works like
-Vim's 'r! <shell-command>'.
+Vim's 'r! or r exclamation point <shell-command>'.
 
 ```
 alias grabdate='rbang "date +%Y-%m-%d"'
+```
 
 Then to invoke:
 

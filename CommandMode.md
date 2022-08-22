@@ -365,7 +365,7 @@ suppress it. In the later case, you might want to say something else.
 Note that we will suppress the spoken output and then speak the fact that
 date was just inserted.
 
-````
+```
 _mode=viper bind ctrl_p { ins_date } { nop; echo date inserted }
 ```
 
